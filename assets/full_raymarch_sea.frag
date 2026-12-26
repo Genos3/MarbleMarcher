@@ -14,7 +14,7 @@
 #define MIN_DIST_S (MIN_DIST * 10.0)
 #define DRAW_DE 0
 
-#define SIMPLE_SHADER 1
+#define SIMPLE_SHADER 0
 
 #if SIMPLE_SHADER
     #define SHADOWS_ENABLED 0
